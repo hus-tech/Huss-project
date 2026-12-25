@@ -160,13 +160,16 @@ nav {
 
 .hero-brand-title {
     display: block;
-    font-size: clamp(36px, 5.2vw, 66px);
+    font-size: clamp(48px, 7vw, 92px) !important;
     font-weight: 900;
-    line-height: 1.15;
-    letter-spacing: -0.5px;
-    color: var(--primary);
-    margin-bottom: 14px;
-    text-shadow: 0 2px 18px #3284f514;
+    line-height: 1.08;
+    color: var(--accent);
+    background: linear-gradient(135deg, #0b1428 0%, #3284f5 55%, #06b6d4 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 16px;
+    filter: drop-shadow(0 6px 18px rgba(50, 132, 245, 0.22));
 }
 
 .section-title > span, .section-label {
